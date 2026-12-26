@@ -1,0 +1,586 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baby Sowmiya | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #F8F6FC;
+            color: #30243D;
+            line-height: 1.7;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 9%;
+            background: #241832;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: white;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #E8DDF5;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #C9A7F0;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 570px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+            padding: 80px 10%;
+            background: linear-gradient(120deg, #251735, #51366F, #9877B8);
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero-content .welcome {
+            color: #D9BDF8;
+            font-size: 17px;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            line-height: 1.2;
+            margin: 15px 0;
+        }
+
+        .hero h1 span {
+            color: #D8B9FF;
+        }
+
+        .hero-content p {
+            color: #E8DFF1;
+            font-size: 17px;
+            margin-bottom: 28px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .primary-btn {
+            background: #D6B8F5;
+            color: #30203F;
+        }
+
+        .secondary-btn {
+            border: 2px solid #E7D9F6;
+            color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 18px #160D2380;
+        }
+
+        .hero-image {
+            width: 300px;
+            height: 370px;
+            object-fit: cover;
+            object-position: center top;
+            border: 7px solid #D9C1F0;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px #170D2780;
+        }
+
+        /* Common Sections */
+        section {
+            padding: 75px 10%;
+            scroll-margin-top: 65px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            color: #553773;
+            font-size: 34px;
+            margin-bottom: 8px;
+        }
+
+        .section-title p {
+            color: #81738F;
+        }
+
+        .underline {
+            width: 65px;
+            height: 4px;
+            background: linear-gradient(90deg, #76549A, #C9A7EF);
+            margin: 12px auto;
+            border-radius: 10px;
+        }
+
+        /* About */
+        .about {
+            background: white;
+        }
+
+        .about-content {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            font-size: 17px;
+            color: #62566D;
+        }
+
+        /* Skills */
+        .skills {
+            background: #F1EAF8;
+        }
+
+        .skill-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .skill {
+            background: white;
+            color: #654487;
+            padding: 15px 30px;
+            border-radius: 12px;
+            font-weight: 600;
+            box-shadow: 0 5px 15px #563A7212;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            background: #68498A;
+            color: white;
+            transform: translateY(-6px);
+        }
+
+        /* Projects */
+        .projects {
+            background: white;
+        }
+
+        .project-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: linear-gradient(145deg, #FBF9FE, #EEE5F7);
+            padding: 30px 25px;
+            border-radius: 16px;
+            border: 1px solid #E4D8EF;
+            border-top: 5px solid #8564A5;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-9px);
+            box-shadow: 0 12px 25px #64427D25;
+        }
+
+        .project-number {
+            color: #A88AC5;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .project-card h3 {
+            color: #573875;
+            margin: 12px 0;
+            font-size: 20px;
+        }
+
+        .project-card p {
+            color: #70647B;
+            font-size: 15px;
+        }
+
+        /* Contact */
+        .contact {
+            background: #F1EAF8;
+        }
+
+        .contact-container {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px #51366F15;
+        }
+
+        .contact-container label {
+            display: block;
+            color: #553773;
+            font-weight: 600;
+            margin: 12px 0 5px;
+        }
+
+        .contact-container input,
+        .contact-container textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #DCCDEB;
+            border-radius: 9px;
+            font-size: 15px;
+            font-family: inherit;
+            background: #FCFAFE;
+            outline: none;
+        }
+
+        .contact-container input:focus,
+        .contact-container textarea:focus {
+            border-color: #8060A3;
+        }
+
+        .contact-container textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .contact-container button {
+            margin-top: 18px;
+            padding: 13px 28px;
+            border: none;
+            border-radius: 8px;
+            background: #68498A;
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .contact-container button:hover {
+            background: #402A59;
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+        footer {
+            background: #241832;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        footer h3 {
+            font-size: 23px;
+            margin-bottom: 5px;
+        }
+
+        footer p {
+            color: #D9CBE8;
+            margin: 5px;
+        }
+
+        .footer-text {
+            color: #C7A6EB;
+            letter-spacing: 2px;
+            margin: 12px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 850px) {
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 55px 7%;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-image {
+                width: 240px;
+                height: 290px;
+            }
+
+            .project-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 12px;
+                padding: 15px 8px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 13px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .project-container {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+
+            .contact-container {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Sowmiya.</div>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>
+                Hi, I'm <span>Baby Sowmiya</span>
+            </h1>
+
+            <p>
+                B.Tech Information Technology Student
+                passionate about coding, technology and
+                building creative solutions. Always ready
+                to learn, explore and grow.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">
+                    Explore My Work
+                </a>
+
+                <a href="#contact" class="btn secondary-btn">
+                    Contact Me
+                </a>
+            </div>
+
+        </div>
+
+        <img src="profile.jpg"
+             alt="Baby Sowmiya professional profile photo"
+             class="hero-image">
+
+    </header>
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <div class="section-title">
+            <h2>About Me</h2>
+            <div class="underline"></div>
+            <p>A little introduction about myself</p>
+        </div>
+
+        <div class="about-content">
+            <p>
+                Hi! I'm Baby Sowmiya, a B.Tech IT student
+                who loves coding, learning new technologies
+                and creating interesting projects. I'm always
+                excited to learn something new and turn my
+                ideas into reality. My goal is to continuously
+                improve my technical skills and build useful
+                applications.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section class="skills" id="skills">
+
+        <div class="section-title">
+            <h2>My Skills</h2>
+            <div class="underline"></div>
+            <p>Technologies and programming languages I know</p>
+        </div>
+
+        <div class="skill-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Java</div>
+            <div class="skill">Python</div>
+            <div class="skill">C</div>
+            <div class="skill">C++</div>
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="projects">
+
+        <div class="section-title">
+            <h2>My Projects</h2>
+            <div class="underline"></div>
+            <p>Some of the projects I have worked on</p>
+        </div>
+
+        <div class="project-container">
+
+            <article class="project-card">
+                <div class="project-number">01</div>
+                <h3>Smart Waste Segregation</h3>
+                <p>
+                    An automated system that separates
+                    waste based on its type using sensors
+                    and servo motors.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <div class="project-number">02</div>
+                <h3>RFID Door Lock System</h3>
+                <p>
+                    A smart security system that uses
+                    RFID technology to provide access
+                    through authorized cards.
+                </p>
+            </article>
+
+            <article class="project-card">
+                <div class="project-number">03</div>
+                <h3>FOG-GUARD</h3>
+                <p>
+                    A safety system designed to improve
+                    visibility awareness and reduce
+                    collision risks in foggy conditions.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+
+        <div class="section-title">
+            <h2>Get In Touch</h2>
+            <div class="underline"></div>
+            <p>Feel free to connect with me</p>
+        </div>
+
+        <div class="contact-container">
+
+            <form>
+
+                <label for="name">Your Name</label>
+                <input type="text"
+                       id="name"
+                       name="name"
+                       placeholder="Enter your name"
+                       required>
+
+                <label for="email">Your Email</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message"
+                          name="message"
+                          placeholder="Write your message..."
+                          required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>Baby Sowmiya</h3>
+
+        <p>B.Tech Information Technology Student</p>
+
+        <p class="footer-text">
+            Learning | Creating | Growing
+        </p>
+
+        <p>© 2026 Baby Sowmiya. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
