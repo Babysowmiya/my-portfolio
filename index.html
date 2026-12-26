@@ -526,38 +526,33 @@
 
     </section>
 
+
     <!-- Contact -->
     <section class="contact" id="contact">
 
         <div class="section-title">
-            <h2>Get In Touch</h2>
+            <h2>Contact Me</h2>
             <div class="underline"></div>
-            <p>Feel free to connect with me</p>
+            <p>Feel free to send me a message!</p>
         </div>
 
         <div class="contact-container">
 
-            <form>
+            <form action="https://formspree.io/f/mjyrjekz"
+                  method="POST">
 
-                <label for="name">Your Name</label>
-                <input type="text"
-                       id="name"
-                       name="name"
-                       placeholder="Enter your name"
-                       required>
+                <label>Your Name</label>
+                <input type="text" name="name"
+                       placeholder="Enter your name" required>
 
-                <label for="email">Your Email</label>
-                <input type="email"
-                       id="email"
-                       name="email"
-                       placeholder="Enter your email"
-                       required>
+                <label>Your Email</label>
+                <input type="email" name="email"
+                       placeholder="Enter your email" required>
 
-                <label for="message">Your Message</label>
-                <textarea id="message"
-                          name="message"
-                          placeholder="Write your message..."
-                          required></textarea>
+                <label>Your Message</label>
+                <textarea name="message"
+                          placeholder="Write your message"
+                        required></textarea>
 
                 <button type="submit">Send Message</button>
 
